@@ -5,6 +5,8 @@ import os
 import numpy as np
 from gbdnn.plotter import Plotter
 
+import utils.transport
+import utils.session
 dir_test_data = os.path.join(os.path.dirname(__file__), 'test.json')
 
 
